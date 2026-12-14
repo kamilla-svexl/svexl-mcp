@@ -1,5 +1,3 @@
-# svexl-mcp
-Comment on live work. Your AI fixes it.
 # Svexl MCP
 
 Comment on live work. Your AI fixes it.
