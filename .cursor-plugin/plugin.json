@@ -1,0 +1,15 @@
+{
+  "name": "svexl",
+  "displayName": "Svexl",
+  "version": "1.0.0",
+  "description": "Read and resolve review comments on live sites, apps, decks and videos, then publish a new version.",
+  "author": {
+    "name": "Svexl",
+    "email": "kamilla@svexl.io"
+  },
+  "homepage": "https://svexl.io",
+  "repository": "https://github.com/kamilla-svexl/svexl-mcp",
+  "license": "MIT",
+  "keywords": ["mcp", "feedback", "review", "comments", "design", "collaboration"],
+  "logo": "assets/logo.svg"
+}
