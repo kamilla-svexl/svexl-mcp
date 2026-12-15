@@ -1,0 +1,10 @@
+{
+  "name": "svexl",
+  "version": "1.0.0",
+  "description": "Read and resolve review comments on live sites, apps, decks and videos, then publish a new version.",
+  "mcpServers": {
+    "svexl": {
+      "httpUrl": "https://svexl.io/mcp"
+    }
+  }
+}
